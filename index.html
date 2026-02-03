@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Digital Banking System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🏦 Secure Digital Banking System</h1>
+
+<div class="card">
+<h2>Create Account</h2>
+<input id="accId" placeholder="Account ID">
+<input id="name" placeholder="Holder Name">
+<input id="balance" placeholder="Initial Balance">
+<select id="status">
+<option>ACTIVE</option>
+<option>BLOCKED</option>
+</select>
+<button onclick="addAccount()">Add Account</button>
+</div>
+
+<div class="card">
+<h2>Transaction</h2>
+<select id="type">
+<option>DEPOSIT</option>
+<option>WITHDRAW</option>
+<option>TRANSFER</option>
+</select>
+
+<input id="from" placeholder="Account ID / From">
+<input id="to" placeholder="To Account (Transfer only)">
+<input id="amount" placeholder="Amount">
+
+<button onclick="processTransaction()">Submit</button>
+</div>
+
+<div class="card">
+<h2>System Output</h2>
+<pre id="output"></pre>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
